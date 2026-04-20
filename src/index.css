@@ -194,8 +194,31 @@ body {
   margin-top: 35%;
 }
 
-.images {
+.cta {
+  display: flex;
   position: relative;
+  background-color: var(--clr-purple);
+  padding-top: 8%;
+  padding-bottom: 8%;
+  padding-left: 10%;
+  padding-right: 10%;
+  margin-top: 10%;
+  justify-content: space-between;
+  color: white;
+  font-size: 30px;
+  align-items: center;
+}
+
+.woo-btn {
+  border-radius: 25px;
+  padding: 20px;
+  height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid white;
+  background-color: transparent;
+  color: white;
 }
 .frame-55 {
   width: 100%;
@@ -228,11 +251,49 @@ body {
 
 .description {
   font-weight: 400;
-font-size: 18px;
+  font-size: 18px;
 }
 .title {
   font-weight: 700;
   font-size: 32px;
   font-style: Bold;
   color: var(--clr-darkgrey);
+}
+
+.footer {
+  display: flex;
+  background-color: var(--clr-purple);
+  padding-top: 8%;
+  padding-bottom: 8%;
+  padding-left: 10%;
+  padding-right: 10%;
+  margin-top: 10%;
+  justify-content: space-between;
+  color: white;
+  /* font-size: 30px; */
+  align-items: center;
+  gap: 20px;
+}
+
+.links {
+  margin-top: 30px;
+}
+.media {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.photo {
+  background-color: white;
+  padding: 10px 15px;
+  align-items: center;
+}
+.photo > img {
+  width: 18px;
+  object-fit: contain;
+}
+
+.photo:first-child > img {
+  width: 8px;
 }
